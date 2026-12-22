@@ -53,6 +53,22 @@ Dataset source: [Kaggle – SEED Power Quality Disturbance Dataset](https://www.
 | Random Forest | 78.47% |
 
 Random Forest achieved better accuracy in this experiment.
+## Visual Results
+
+### Normal Sinusoidal Waveform
+![Normal Waveform](normal_waveform.png)
+
+### Power Quality Waveforms
+![All Waveforms](all_waveforms.png)
+
+### Dataset Distribution
+![Dataset Distribution](dataset_distribution.png)
+
+### Model Accuracy Comparison
+![Model Comparison](model_comparison.png)
+
+### Random Forest Confusion Matrix
+![Confusion Matrix](confusion_matrix.png)
 
 ## Technologies Used
 - Python
