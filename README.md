@@ -61,6 +61,9 @@ Random Forest achieved better accuracy in this experiment.
 ### Power Quality Waveforms
 ![All Waveforms](all_waveforms.png)
 
+### Comparsion of Power Quality Singals
+![Comparsion of Power Quality Singals](comparison_of_power_quality_signals.png)
+
 ### Dataset Distribution
 ![Dataset Distribution](dataset_distribution.png)
 
